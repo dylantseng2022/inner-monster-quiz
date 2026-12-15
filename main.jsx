@@ -5,14 +5,14 @@ import { ArrowLeft, ArrowRight, Sparkles, RotateCcw, Share2, Download, Languages
 import "./style.css";
 
 const monsters = [
-  { id:"prank", emoji:"👹", name:"搗蛋魔王", en:"Prank Overlord", color:"#ff7b61", tagline:"你的快樂，來自世界突然歪掉的那一秒。", desc:"你有一顆停不下來的惡作劇腦袋。擅長把平凡日常變成驚喜現場，而且很懂得拿捏分寸——最好笑的不是混亂，而是大家一起笑出來。", skill:"氣氛瞬間改造", weakness:"看到「禁止搞笑」四個字就會手癢", quote:"我沒有搗蛋，我只是在替生活加點特效。", stats:[92,76,66] },
-  { id:"schemer", emoji:"🦇", name:"腹黑小妖", en:"Little Schemer", color:"#ad8cff", tagline:"你不動聲色，但腦內劇場已經演到第三季。", desc:"你觀察力敏銳，總能發現別人沒注意到的小細節。你不一定是第一個出手的人，卻常常是那個早就想好整套計畫的人。", skill:"神祕布局術", weakness:"計畫太完美，常常忘了開始執行", quote:"嘻嘻……你現在才發現嗎？", stats:[78,95,58] },
-  { id:"chaos", emoji:"🔥", name:"暴走怪獸", en:"Chaos Beast", color:"#ff9b45", tagline:"靈感一來，理智請先靠邊站。", desc:"你充滿行動力，想到有趣的事就想立刻試試看。你帶來的能量很有感染力，常常讓一群人從「蛤？」變成「好啦一起玩！」", skill:"三秒啟動衝刺", weakness:"開始前很少先看說明書", quote:"先做再說！人生不能只有待辦清單！", stats:[97,57,79] },
-  { id:"lazy", emoji:"💤", name:"懶散怪", en:"The Lazy Gremlin", color:"#73c9d5", tagline:"能用一根手指解決，絕不用兩根。", desc:"你追求舒服、有效率，而且很會替自己找出最省力的路。你的幽默通常淡淡的，卻常常一擊命中。你不是沒想法，只是不想浪費電量。", skill:"極限省電模式", weakness:"起身拿遙控器像是一場遠征", quote:"我不是懶，我是在優化能量配置。", stats:[55,69,98] },
-  { id:"drama", emoji:"🎭", name:"戲精怪", en:"Drama Sprite", color:"#ff83bd", tagline:"人生沒有小事，只有還沒配樂的大場面。", desc:"你情感豐富、表達力十足，平淡的事情到你手上都能變得有趣。你很會帶動氣氛，也知道怎麼用一點誇張讓大家記住這個瞬間。", skill:"情境渲染大法", weakness:"講一件小事常常需要前情提要", quote:"等一下，這段我要從頭演一次。", stats:[86,72,74] },
-  { id:"idea", emoji:"🧪", name:"鬼點子怪", en:"Idea Goblin", color:"#a7df71", tagline:"你的腦袋不是轉不停，是根本沒有關機鍵。", desc:"你喜歡新鮮、有趣又不按牌理出牌的點子。你能把不起眼的小東西重新組合，變成一個讓人眼睛一亮的玩法。", skill:"腦洞無限生成", weakness:"同時開了太多分頁，忘了原本要做什麼", quote:"等等！我又想到一個更好玩的！", stats:[82,89,70] },
-  { id:"mystery", emoji:"🌙", name:"神祕怪", en:"Mystery Mite", color:"#8fa4ff", tagline:"你安靜地觀察，偶爾丟出一句神祕發言。", desc:"你有自己的節奏，不急著成為全場焦點。你喜歡保留一點神祕感，也常用意想不到的角度看事情，讓人猜不透你下一步。", skill:"神祕感結界", weakness:"別人常問你「你剛剛在想什麼？」", quote:"知道太多，就不好玩了。", stats:[66,91,77] },
-  { id:"roast", emoji:"😈", name:"嘴砲怪", en:"Roast Imp", color:"#ff6d83", tagline:"你的反應速度，快過別人的載入動畫。", desc:"你反應靈活，擅長用一句話點出有趣之處。你喜歡機智互動，懂得用幽默拉近距離；最棒的吐槽，是讓當事人也忍不住笑出來。", skill:"神級接梗反射", weakness:"腦中吐槽太多，偶爾忘記先過濾", quote:"我不是在吐槽，我是在提供精簡版觀點。", stats:[88,84,63] }
+  { id:"prank", emoji:"👹", name:"搗蛋魔王", en:"Prank Overlord", posterTag:"最愛惡作劇的", color:"#269bd5", tagline:"你的快樂，來自世界突然歪掉的那一秒。", desc:"你有一顆停不下來的惡作劇腦袋。擅長把平凡日常變成驚喜現場，而且很懂得拿捏分寸——最好笑的不是混亂，而是大家一起笑出來。", skill:"氣氛瞬間改造", weakness:"看到「禁止搞笑」四個字就會手癢", quote:"我沒有搗蛋，我只是在替生活加點特效。", stats:[92,76,66] },
+  { id:"schemer", emoji:"🦇", name:"腹黑小妖", en:"Little Schemer", posterTag:"表面無害的", color:"#f0443d", tagline:"你不動聲色，但腦內劇場已經演到第三季。", desc:"你觀察力敏銳，總能發現別人沒注意到的小細節。你不一定是第一個出手的人，卻常常是那個早就想好整套計畫的人。", skill:"神祕布局術", weakness:"計畫太完美，常常忘了開始執行", quote:"嘻嘻……你現在才發現嗎？", stats:[78,95,58] },
+  { id:"chaos", emoji:"🔥", name:"暴走怪獸", en:"Chaos Beast", posterTag:"行動派的", color:"#f59a24", tagline:"靈感一來，理智請先靠邊站。", desc:"你充滿行動力，想到有趣的事就想立刻試試看。你帶來的能量很有感染力，常常讓一群人從「蛤？」變成「好啦一起玩！」", skill:"三秒啟動衝刺", weakness:"開始前很少先看說明書", quote:"先做再說！人生不能只有待辦清單！", stats:[97,57,79] },
+  { id:"lazy", emoji:"💤", name:"懶散怪", en:"The Lazy Gremlin", posterTag:"能躺就不站的", color:"#8ccf32", tagline:"能用一根手指解決，絕不用兩根。", desc:"你追求舒服、有效率，而且很會替自己找出最省力的路。你的幽默通常淡淡的，卻常常一擊命中。你不是沒想法，只是不想浪費電量。", skill:"極限省電模式", weakness:"起身拿遙控器像是一場遠征", quote:"我不是懶，我是在優化能量配置。", stats:[55,69,98] },
+  { id:"drama", emoji:"🎭", name:"戲精怪", en:"Drama Sprite", posterTag:"人生就是舞台的", color:"#9956d9", tagline:"人生沒有小事，只有還沒配樂的大場面。", desc:"你情感豐富、表達力十足，平淡的事情到你手上都能變得有趣。你很會帶動氣氛，也知道怎麼用一點誇張讓大家記住這個瞬間。", skill:"情境渲染大法", weakness:"講一件小事常常需要前情提要", quote:"等一下，這段我要從頭演一次。", stats:[86,72,74] },
+  { id:"idea", emoji:"🧪", name:"鬼點子怪", en:"Idea Goblin", posterTag:"腦洞無限的", color:"#16b79d", tagline:"你的腦袋不是轉不停，是根本沒有關機鍵。", desc:"你喜歡新鮮、有趣又不按牌理出牌的點子。你能把不起眼的小東西重新組合，變成一個讓人眼睛一亮的玩法。", skill:"腦洞無限生成", weakness:"同時開了太多分頁，忘了原本要做什麼", quote:"等等！我又想到一個更好玩的！", stats:[82,89,70] },
+  { id:"mystery", emoji:"🌙", name:"神祕怪", en:"Mystery Mite", posterTag:"不按牌理出牌的", color:"#7654c7", tagline:"你安靜地觀察，偶爾丟出一句神祕發言。", desc:"你有自己的節奏，不急著成為全場焦點。你喜歡保留一點神祕感，也常用意想不到的角度看事情，讓人猜不透你下一步。", skill:"神祕感結界", weakness:"別人常問你「你剛剛在想什麼？」", quote:"知道太多，就不好玩了。", stats:[66,91,77] },
+  { id:"roast", emoji:"😈", name:"嘴砲怪", en:"Roast Imp", posterTag:"反應超快的", color:"#f5b21b", tagline:"你的反應速度，快過別人的載入動畫。", desc:"你反應靈活，擅長用一句話點出有趣之處。你喜歡機智互動，懂得用幽默拉近距離；最棒的吐槽，是讓當事人也忍不住笑出來。", skill:"神級接梗反射", weakness:"腦中吐槽太多，偶爾忘記先過濾", quote:"我不是在吐槽，我是在提供精簡版觀點。", stats:[88,84,63] }
 ];
 
 const questions = [
@@ -88,16 +88,21 @@ function App(){
     <div className="result-kicker"><Sparkles size={15}/> {t.done}</div>
     <h2>{t.your}</h2>
     <div className="result-card" ref={cardRef} style={{"--monster":result.color}}>
-     <div className="card-top"><span>INNER MONSTER LAB</span><span>NO. 00{monsters.indexOf(result)+1}</span></div>
-     <div className="result-orb"><div className="result-ring"/><div className="result-emoji">{result.emoji}</div><span className="orbit-dot">✦</span></div>
-     <div className="monster-name">{lang==="zh"?result.name:result.en}</div>
-     <div className="monster-tagline">{result.tagline}</div>
-     <div className="card-divider"/>
-     <p className="monster-desc">{result.desc}</p>
-     <div className="stat-list">{result.stats.map((v,i)=><div className="stat" key={i}><div className="stat-head"><span>{t.stats[i]}</span><b>{v}%</b></div><div className="stat-track"><div style={{width:`${v}%`}}/></div></div>)}</div>
-     <div className="card-facts"><div><small>{t.skill}</small><b>{result.skill}</b></div><div><small>{t.weak}</small><b>{result.weakness}</b></div></div>
-     <div className="monster-quote">「{result.quote}」</div>
-     <div className="card-bottom">JUST FOR FUN · NOT A DIAGNOSIS</div>
+     <div className="poster-head">
+      <div className="poster-kicker">{lang==="zh"?result.posterTag:"MEET THE MONSTER"}</div>
+      <div className="poster-title">{lang==="zh"?result.name:result.en}</div>
+      <div className="poster-number">INNER MONSTER No.{String(monsters.indexOf(result)+1).padStart(2,"0")}</div>
+     </div>
+     <div className="poster-image"><img src={`/monsters/${result.id}.webp`} alt={result.name} /></div>
+     <div className="poster-caption">{result.tagline}</div>
+     <div className="poster-details">
+      <div className="card-top"><span>INNER MONSTER LAB</span><span>SUBJECT #{String(monsters.indexOf(result)+1).padStart(3,"0")}</span></div>
+      <p className="monster-desc">{result.desc}</p>
+      <div className="stat-list">{result.stats.map((v,i)=><div className="stat" key={i}><div className="stat-head"><span>{t.stats[i]}</span><b>{v}%</b></div><div className="stat-track"><div style={{width:`${v}%`}}/></div></div>)}</div>
+      <div className="card-facts"><div><small>{t.skill}</small><b>{result.skill}</b></div><div><small>{t.weak}</small><b>{result.weakness}</b></div></div>
+      <div className="monster-quote">「{result.quote}」</div>
+      <div className="card-bottom">JUST FOR FUN · NOT A DIAGNOSIS</div>
+     </div>
     </div>
     <div className="result-actions"><button className="primary" onClick={share}><Share2 size={17}/>{t.share}</button><button className="secondary" onClick={download}><Download size={17}/>{t.download}</button></div>
     <button className="again" onClick={reset}><RotateCcw size={15}/>{t.restart}</button>
