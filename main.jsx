@@ -68,7 +68,7 @@ function App(){
    {stage==="home"&&<section className="hero">
     <div className="orb orb-a"/><div className="orb orb-b"/>
     <div className="eyebrow"><span className="pulse"/> CLASSIFIED PERSONALITY EXPERIMENT</div>
-    <div className="hero-art"><div className="ring ring-one"/><div className="ring ring-two"/><div className="monster-main">👹</div><span className="spark s1">✦</span><span className="spark s2">✧</span><span className="spark s3">✦</span><span className="floating-tag">SUBJECT #008</span></div>
+    <div className="hero-art"><div className="ring ring-one"/><div className="ring ring-two"/><img className="monster-main" src="/prank.webp" alt="搗蛋魔王" style={{display:"block",width:"min(62vw, 340px)",maxHeight:"340px",height:"auto",objectFit:"contain",filter:"drop-shadow(0 18px 28px rgba(0,0,0,.28))"}} /><span className="spark s1">✦</span><span className="spark s2">✧</span><span className="spark s3">✦</span><span className="floating-tag">SUBJECT #008</span></div>
     <h1>{lang==="zh"?<>探索你內在的<br/><em>惡搞小怪物</em></>:<>Meet Your<br/><em>Inner Monster</em></>}</h1>
     <p className="hero-sub">{t.subtitle}</p><p className="intro">{t.intro}</p>
     <button className="primary" onClick={()=>setStage("quiz")}>{t.start}<ArrowRight size={18}/></button>
@@ -93,7 +93,7 @@ function App(){
       <div className="poster-title">{lang==="zh"?result.name:result.en}</div>
       <div className="poster-number">INNER MONSTER No.{String(monsters.indexOf(result)+1).padStart(2,"0")}</div>
      </div>
-     <div className="poster-image"><img src={`/monsters/${result.id}.webp`} alt={result.name} /></div>
+     <div className="poster-image"><img src={`/${result.id}.webp`} alt={result.name} /></div>
      <div className="poster-caption">{result.tagline}</div>
      <div className="poster-details">
       <div className="card-top"><span>INNER MONSTER LAB</span><span>SUBJECT #{String(monsters.indexOf(result)+1).padStart(3,"0")}</span></div>
